@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f42f8d">
+  <title>BEDAZZLING — Sticker Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-sparkles" aria-hidden="true"></div>
+  <main id="app">
+    <header class="brand-header">
+      <span class="brand-kicker">THE GLAMOROUS LITTLE</span>
+      <span class="brand-decor decor-left">✦</span>
+      <img class="brand-decor decor-cherries" src="assets/decor/bedazzling-cherries.png" alt="">
+      <div class="brand-copy">
+        <h1>BEDAZZLING</h1>
+        <p>Sticker Studio <span>♡</span></p>
+        <div class="tagline">✧ &nbsp; MAKE IT SPARKLE &nbsp; ✧</div>
+      </div>
+      <img class="brand-decor decor-cat" src="assets/decor/bedazzling-black-cat.png" alt="BEDAZZLING black cat mascot">
+      <img class="brand-decor decor-bow" src="assets/decor/bedazzling-pink-bow.png" alt="">
+    </header>
+
+    <section class="workspace" aria-label="Photo editor">
+      <div class="photo-frame">
+        <div id="photoCanvas" class="photo-canvas">
+          <div id="photoPlaceholder">
+            <span class="placeholder-icon">✧</span>
+            <p>ADD YOUR PHOTO</p>
+            <small>YOUR MASTERPIECE STARTS HERE</small>
+          </div>
+          <img id="uploadedPhoto" alt="Your uploaded photo">
+          <div id="stickerLayer"></div>
+          <div class="canvas-corner corner-tl">✦</div>
+          <div class="canvas-corner corner-br">♡</div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="main-toolbar" aria-label="Editor tools">
+      <button id="undoBtn" class="round-tool" type="button" title="Undo" aria-label="Undo">↶</button>
+      <button id="stickersTab" class="tab-button active" type="button">♡ &nbsp; STICKERS</button>
+      <button id="colorsTab" class="tab-button" type="button">♧ &nbsp; COLORS</button>
+      <button id="deleteBtn" class="round-tool" type="button" title="Delete selected sticker" aria-label="Delete">♜</button>
+    </nav>
+
+    <section class="editor-panels">
+      <section id="stickerPanel" class="library-panel sticker-library">
+        <div class="panel-heading"><span>THE RHINESTONE BAR</span><i>✧</i></div>
+        <div id="stickerGrid" class="sticker-grid"></div>
+      </section>
+
+      <section id="colorPanel" class="library-panel color-library">
+        <div class="panel-heading"><span>YOUR COLOR STORY</span><i>♡</i></div>
+        <div class="color-content">
+          <div class="preview-area">
+            <div id="colorPreviewGem" class="color-preview-gem"></div>
+            <small>PREVIEW</small>
+          </div>
+          <div class="color-options">
+            <button class="color-item selected" data-color="silver" aria-label="Silver" type="button"></button>
+            <button class="color-item" data-color="gold" aria-label="Gold" type="button"></button>
+            <button class="color-item" data-color="pink" aria-label="Pink" type="button"></button>
+            <button class="color-item" data-color="orange" aria-label="Orange" type="button"></button>
+            <button class="color-item" data-color="yellow" aria-label="Yellow" type="button"></button>
+            <button class="color-item" data-color="green" aria-label="Green" type="button"></button>
+            <button class="color-item" data-color="blue" aria-label="Blue" type="button"></button>
+            <button class="color-item" data-color="black" aria-label="Black" type="button"></button>
+            <button class="color-item" data-color="white" aria-label="White" type="button"></button>
+            <button class="color-item" data-color="purple" aria-label="Purple" type="button"></button>
+          </div>
+        </div>
+        <div class="intensity-wrap">
+          <label for="intensity">SPARKLE INTENSITY</label>
+          <input id="intensity" type="range" min="0" max="100" value="100">
+          <span class="slider-heart">♥</span>
+        </div>
+      </section>
+    </section>
+
+    <footer class="bottom-actions">
+      <button id="addPhotoBtn" class="action-button" type="button"><span>▧</span> ADD PHOTO <b>＋</b></button>
+      <img class="footer-heart-gem" src="assets/decor/bedazzling-pink-heart.png" alt="" aria-hidden="true">
+      <button id="downloadBtn" class="action-button" type="button"><span>⇩</span> DOWNLOAD</button>
+      <input type="file" id="photoUpload" accept="image/jpeg,image/png,image/webp" hidden>
+    </footer>
+    <div class="footer-decoration"><img src="assets/decor/bedazzling-cherries.png" alt=""><span>MADE WITH LOVE &nbsp; AND &nbsp; SPARKLE</span><img class="footer-cat" src="assets/decor/bedazzling-black-cat.png" alt=""></div>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
